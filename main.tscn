@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c8ijw8flxumu8"]
+
+[ext_resource type="PackedScene" uid="uid://hw77qe7ewdic" path="res://Models/Table.blend" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=641482233]
+
+[node name="Table" parent="." unique_id=988637889 instance=ExtResource("1_ig7tw")]
