@@ -1,7 +1,22 @@
 [gd_scene format=3 uid="uid://c8ijw8flxumu8"]
 
-[ext_resource type="PackedScene" uid="uid://hw77qe7ewdic" path="res://Models/Table.blend" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://bgivgkvo8fwvk" path="res://controller.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://coi6yuekuqmn2" path="res://table/table.tscn" id="1_ig7tw"]
 
-[node name="Main" type="Node2D" unique_id=641482233]
+[sub_resource type="PlaneMesh" id="PlaneMesh_ig7tw"]
+size = Vector2(25, 25)
+
+[node name="Main" type="Node3D" unique_id=83968967]
+
+[node name="Control" type="Node" parent="." unique_id=1667948654 node_paths=PackedStringArray("table")]
+script = ExtResource("1_h2yge")
+player_count = 6
+table = NodePath("../Table")
 
 [node name="Table" parent="." unique_id=988637889 instance=ExtResource("1_ig7tw")]
+
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=57611947]
+mesh = SubResource("PlaneMesh_ig7tw")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=2097066105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.3462687, 7.3725867, 0)

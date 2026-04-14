@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://ox6n2he8nadj"]
+
+[ext_resource type="Script" uid="uid://cctnv6khpslx4" path="res://player/player.gd" id="1_oul6g"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_sh265"]
+radius = 1.0
+height = 4.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kqu6x"]
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_4flbx"]
+radius = 0.125
+height = 0.25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oul6g"]
+albedo_color = Color(1.6364455e-06, 0.6119771, 0.6192675, 1)
+
+[node name="Player" type="Node3D" unique_id=403207499 node_paths=PackedStringArray("hands")]
+script = ExtResource("1_oul6g")
+hands = NodePath("Body/Hands")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=228347052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.307, -0.566)
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=950826261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("CapsuleMesh_sh265")
+surface_material_override/0 = SubResource("StandardMaterial3D_kqu6x")
+
+[node name="Hands" type="Node3D" parent="Body" unique_id=1102753264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -1.25)
+
+[node name="Left Hand" type="MeshInstance3D" parent="Body/Hands" unique_id=1549148055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0, 0)
+mesh = SubResource("SphereMesh_4flbx")
+surface_material_override/0 = SubResource("StandardMaterial3D_oul6g")
+
+[node name="Right Hand" type="MeshInstance3D" parent="Body/Hands" unique_id=319119545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, 0)
+mesh = SubResource("SphereMesh_4flbx")
+surface_material_override/0 = SubResource("StandardMaterial3D_oul6g")

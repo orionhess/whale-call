@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dsjds6fa0caj7"
-path="res://.godot/imported/Playing Card.blend-883691861c009e4d1fa30d92a59ccb26.scn"
+uid="uid://hw77qe7ewdic"
+path="res://.godot/imported/Table.blend-c202890a1fe3e8b0f76024f175573dd3.scn"
 
 [deps]
 
-source_file="res://Models/Playing Card.blend"
-dest_files=["res://.godot/imported/Playing Card.blend-883691861c009e4d1fa30d92a59ccb26.scn"]
+source_file="res://table/Table.blend"
+dest_files=["res://.godot/imported/Table.blend-c202890a1fe3e8b0f76024f175573dd3.scn"]
 
 [params]
 
